@@ -1,0 +1,45 @@
+fastapi
+uvicorn
+docker
+
+
+gradio
+gradio-litmodel3d
+transformers
+tokenizer
+pandas
+redis
+huggingface_hub
+psutil
+tqdm
+datasets
+torch
+torchvision
+gitpython
+pynvml
+plotly
+
+imageio
+imageio-ffmpeg
+easydict
+rembg
+onnxruntime-gpu
+plyfile
+trimesh[easy]
+pyvista
+pymeshfix
+python-igraph
+safetensors
+ninja
+spconv-cu118
+xformers
+flash-attn
+
+# Git dependencies
+git+https://github.com/NVlabs/nvdiffrast.git
+git+https://github.com/autonomousvision/mip-splatting.git#subdirectory=submodules/diff-gaussian-rasterization
+git+https://github.com/SarahWeiii/diso.git
+git+https://github.com/EasternJournalist/utils3d.git
+
+# Kaolin (try multiple options)
+kaolin @ https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.4.0_cu118/kaolin-0.16.0-cp310-cp310-linux_x86_64.whl
